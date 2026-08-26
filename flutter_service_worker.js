@@ -3,7 +3,7 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"version.json": "301276e17a42863268ad042c85e34909",
+const RESOURCES = {"version.json": "f47f2d40bce96de37a90d2494346b161",
 "app-cache-manager.js": "938428c41768dd4130cc0e211d7e9670",
 "icons/Icon-192.png": "ac9a721a12bbc803b44f645561ecb1e1",
 "icons/Icon-maskable-512.png": "301a7604d45b3e739efc881eb04896ea",
@@ -161,7 +161,7 @@ const RESOURCES = {"version.json": "301276e17a42863268ad042c85e34909",
 "assets/resources/content/katakana.json": "53d7778ea2a10bd3bda48745b7692c58",
 "assets/resources/content/kanji_data.json": "d75b15dd6daf1b68f2f4bb6aa0086e44",
 "assets/resources/content/hiragana.json": "d0f81a73a5799d671772e975ae792106",
-"assets/resources/content/radio_stations.json": "883d3a7a4ac74ea2bce776be6b310960",
+"assets/resources/content/radio_stations.json": "59605f02b6eae66619560d426e8a094a",
 "assets/resources/content/lectures/numbers/en_US.md": "f6d96efc39771111e12bed3ba76d9a0b",
 "assets/resources/content/lectures/numbers/es_ES.md": "a175c693875b909249b6119fa063ec55",
 "assets/resources/content/lectures/lectures_manifest.json": "7ab77a9f070be8c71beb862a80c42c47",
@@ -6680,7 +6680,7 @@ const RESOURCES = {"version.json": "301276e17a42863268ad042c85e34909",
 "assets/packages/line_icons/lib/assets/fonts/LineIcons.ttf": "bcaf3ba974cf7900b3c158ca593f4971",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "89261c1675d0a81b3f8f53cb9dc7057d",
 "main.dart.js": "d9f8c22d59a1a1ebc55d72a2c1269772",
-"flutter_bootstrap.js": "1a42571334bf88cb3168391a292ba6c0",
+"flutter_bootstrap.js": "1ad42944eb512178f251c26d5f6df380",
 "manifest.json": "52c5b0fc5061fffaaabcfaeb68a3a169"};
 // The application shell files that are downloaded before a service worker can
 // start.
