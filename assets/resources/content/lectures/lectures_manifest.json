@@ -1,0 +1,17 @@
+[
+  {
+    "id": "hiragana",
+    "descriptionKey": "hiragana",
+    "imagePath": "resources/img/panda.jpeg"
+  },
+  {
+    "id": "katakana",
+    "descriptionKey": "katakana",
+    "imagePath": "resources/img/village.jpeg"
+  },
+  {
+    "id": "numbers",
+    "descriptionKey": "numbers",
+    "imagePath": "resources/img/abacus.jpeg"
+  }
+]
