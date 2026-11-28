@@ -1,27 +1,226 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 
 <head>
   <base href="/">
 
   <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- iOS meta tags & icons -->
+  <title>Nekolingo – Aprende japonés: Kanji, Vocabulario y JLPT</title>
+  <meta name="description" content="Aprende japonés gratis con Nekolingo: estudia Hiragana, Katakana, trazos de Kanji, conjugaciones, flashcards JLPT N5-N1, minijuegos y radio japonesa online.">
+  <meta name="keywords" content="Nekolingo, aprender japonés, estudiar japonés online, kanji, hiragana, katakana, vocabulario japonés, flashcards japonés, JLPT, Noken, N5, N4, N3, N2, N1, conjugaciones japonés, minijuegos japonés">
+  <meta name="author" content="Luciano Burgos">
+  <meta name="application-name" content="Nekolingo">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#1E1E1E">
+
+  <link rel="canonical" href="https://www.nekolingo.com/">
+
+  <!-- Open Graph / Facebook / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nekolingo">
+  <meta property="og:url" content="https://www.nekolingo.com/">
+  <meta property="og:title" content="Nekolingo – Aprende japonés: Kanji, Vocabulario y JLPT">
+  <meta property="og:description" content="Aprende japonés gratis con Nekolingo: Hiragana, Katakana, escritura de Kanji, vocabulario con flashcards JLPT N5-N1, conjugaciones, minijuegos y radio japonesa.">
+  <meta property="og:image" content="https://www.nekolingo.com/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nekolingo – Aplicación web y Android para aprender japonés">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nekolingo – Aprende japonés: Kanji, Vocabulario y JLPT">
+  <meta name="twitter:description" content="Aprende japonés gratis con Nekolingo: Hiragana, Katakana, Kanji, vocabulario y flashcards JLPT N5-N1, minijuegos y radio japonesa.">
+  <meta name="twitter:image" content="https://www.nekolingo.com/og-image.jpg">
+  <meta name="twitter:image:alt" content="Nekolingo – Aprende japonés online">
+
+  <!-- iOS & PWA meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Nekolingo">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="icons/Icon-192.png">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png" />
-
-  <title>Nekolingo</title>
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" sizes="72x72" href="favicon.png">
   <link rel="manifest" href="manifest.json">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.nekolingo.com/#website",
+        "name": "Nekolingo",
+        "alternateName": ["Nekolingo App", "Nekolingo Japonés"],
+        "url": "https://www.nekolingo.com/",
+        "inLanguage": ["es", "en"],
+        "description": "Plataforma gratuita para aprender japonés online: silabarios Hiragana y Katakana, escritura de Kanji, vocabulario con flashcards JLPT N5-N1, conjugaciones verbales, minijuegos y radio japonesa."
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://www.nekolingo.com/#app",
+        "name": "Nekolingo",
+        "url": "https://www.nekolingo.com/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.yalscript.nekolingo",
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.yalscript.nekolingo"
+        ],
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web, Android",
+        "browserRequirements": "Requires JavaScript and WebAssembly",
+        "inLanguage": ["es", "en"],
+        "image": "https://www.nekolingo.com/og-image.jpg",
+        "screenshot": "https://www.nekolingo.com/og-image.jpg",
+        "author": {
+          "@type": "Person",
+          "name": "Luciano Burgos"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        },
+        "featureList": [
+          "Lecciones de japonés paso a paso",
+          "Silabarios Hiragana y Katakana con práctica de escritura",
+          "Kanji por grado escolar, Japonia y JLPT N5-N1 con orden de trazos y buscador por dibujo",
+          "Vocabulario y Flashcards con frases de ejemplo por nivel JLPT N5-N1",
+          "Práctica de conjugaciones verbales en japonés",
+          "Minijuegos interactivos y multijugador (Flappy Neko, Sopa de letras, Juego de parejas, Pictionary)",
+          "Emisoras de radio japonesa en directo"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, #1E1E1E 0%, #0B0B0B 100%);
+      color: #FFFFFF;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    #seo-fallback {
+      box-sizing: border-box;
+      min-height: 100vh;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    #seo-fallback header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    #seo-fallback img {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+    }
+
+    #seo-fallback h1 {
+      margin: 0;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    #seo-fallback h2 {
+      margin: 8px 0 4px;
+      font-size: 1.2rem;
+      color: #8E54E9;
+    }
+
+    #seo-fallback p, #seo-fallback li {
+      color: rgba(255, 255, 255, 0.78);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    #seo-fallback ul {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      gap: 6px;
+    }
+
+    #seo-fallback a {
+      color: #4776E6;
+      text-decoration: none;
+    }
+
+    #seo-fallback a:hover {
+      text-decoration: underline;
+    }
+
+    .seo-loading {
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.55);
+    }
+  </style>
 </head>
 
 <body>
+  <main id="seo-fallback">
+    <header>
+      <img src="icons/Icon-192.png" alt="Logo de Nekolingo" width="56" height="56">
+      <div>
+        <h1>Nekolingo – Aprende japonés online</h1>
+        <p class="seo-loading">Cargando aplicación...</p>
+      </div>
+    </header>
+
+    <p>
+      Descubre el idioma japonés con <strong>Nekolingo</strong>, la aplicación gratuita en web y Android para aprender japonés paso a paso, tanto si eres principiante como si preparas el examen oficial JLPT (Noken N5 a N1).
+    </p>
+
+    <section>
+      <h2>Qué puedes estudiar y practicar en Nekolingo</h2>
+      <ul>
+        <li><strong>Silabarios Hiragana y Katakana:</strong> aprende a leer y dibujar cada kana trazo a trazo.</li>
+        <li><strong>Kanji y buscador por dibujo:</strong> estudia kanji por nivel JLPT (N5–N1), grado escolar o Japonia, y reconoce kanjis dibujándolos.</li>
+        <li><strong>Vocabulario y Flash cards con ejemplos:</strong> repasa más de 3.000 palabras con frases de ejemplo en modo lectura y modo rápido.</li>
+        <li><strong>Conjugaciones verbales:</strong> practica las principales formas verbales del japonés.</li>
+        <li><strong>Minijuegos, multijugador y radio japonesa:</strong> juega a Flappy Neko, Sopa de letras, Juego de parejas, Pictionary y escucha emisoras de Japón en directo.</li>
+      </ul>
+    </section>
+
+    <p>
+      Disponible también en
+      <a href="https://play.google.com/store/apps/details?id=com.yalscript.nekolingo" rel="noopener noreferrer">Google Play Store</a>.
+    </p>
+
+    <noscript>
+      <p>Nekolingo requiere JavaScript habilitado en tu navegador para cargar la aplicación interactiva.</p>
+    </noscript>
+  </main>
+
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var fallback = document.getElementById('seo-fallback');
+      if (fallback) {
+        fallback.remove();
+      }
+    });
+  </script>
   <script src="flutter_bootstrap.js" async></script>
   <script>
     // Dynamically load app-cache-manager.js with cache-busting query string

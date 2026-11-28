@@ -1,13 +1,27 @@
 {
-    "name": "Nekolingo",
+    "id": "/",
+    "name": "Nekolingo – Aprende japonés",
     "short_name": "Nekolingo",
-    "start_url": ".",
+    "lang": "es",
+    "start_url": "/",
+    "scope": "/",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#1E1E1E",
+    "theme_color": "#1E1E1E",
+    "description": "Aprende japonés gratis con Nekolingo: estudia Hiragana, Katakana, trazos de Kanji, conjugaciones, flashcards JLPT N5-N1, minijuegos y radio japonesa online.",
     "orientation": "portrait-primary",
+    "categories": [
+        "education",
+        "books"
+    ],
     "prefer_related_applications": false,
+    "related_applications": [
+        {
+            "platform": "play",
+            "url": "https://play.google.com/store/apps/details?id=com.yalscript.nekolingo",
+            "id": "com.yalscript.nekolingo"
+        }
+    ],
     "icons": [
         {
             "src": "icons/Icon-192.png",
